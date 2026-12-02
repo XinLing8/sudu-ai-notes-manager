@@ -1,0 +1,23 @@
+# Java / Maven
+backend/target/
+*.class
+*.log
+
+# IDE
+.idea/
+.vscode/
+
+# Node.js
+frontend/node_modules/
+frontend/dist/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+frontend/.env.local
+frontend/.env.*.local
+
+# Operating system
+.DS_Store
+Thumbs.db
